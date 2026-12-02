@@ -25,15 +25,15 @@
 .hero-kicker-extra i {display:block;width:20px;height:1px;background:#3c6176;}
 .hero-ambient {position:absolute;z-index:0;font:700 190px "Space Grotesk",sans-serif;color:#90dce404;letter-spacing:-.1em;right:-6%;top:4%;pointer-events:none;user-select:none;}
 .hero-copy > * {position:relative;}
-.experience-stage { height:560px;position:relative;isolation:isolate;border:1px solid #6c9ec12b;border-radius:22px;background:linear-gradient(150deg,#0e1c2c 0%,#070e1c 60%,#100e22 100%);box-shadow:0 0 0 1px #071727 inset,0 30px 80px #02071384;overflow:visible; }
-.experience-stage::before {content:"";position:absolute;inset:0;border-radius:22px;z-index:2;pointer-events:none;box-shadow:inset 0 0 100px #060b169a,inset 0 0 0 1px #bce5ed05;}
-.stage-radial {position:absolute;inset:0;overflow:hidden;border-radius:22px;z-index:0;background:radial-gradient(circle at 53% 47%,#19638456,transparent 31%),radial-gradient(circle at 58% 46%,#8a6fde2f,transparent 58%);}
-.stage-grid {position:absolute;inset:0;z-index:1;border-radius:22px;opacity:.5;overflow:hidden;background-image:linear-gradient(#88d4f00b 1px,transparent 1px),linear-gradient(90deg,#88d4f00b 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(90deg,transparent,black 28%,black 80%,transparent);}
+.experience-stage { height:560px;position:relative;isolation:isolate;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible; }
+.experience-stage::before {display:none;}
+.stage-radial {display:none;}
+.stage-grid {display:none;}
 .stage-top {position:absolute;z-index:5;top:21px;left:22px;right:22px;display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 10px "Space Grotesk",sans-serif;letter-spacing:.13em;color:#8eb5c6;pointer-events:none;}
 .stage-live {display:flex;align-items:center;gap:9px;color:#b5f1e9;}
 .stage-live i {display:block;width:7px;height:7px;border-radius:50%;background:#8df0b3;box-shadow:0 0 14px #4ccfa5;}
 .stage-coordinates {font-size:8px;color:#65859c;}
-.scene-container {position:absolute;inset:0;z-index:2;border-radius:22px;overflow:hidden;touch-action:pan-y;}
+.scene-container {position:absolute;inset:0;z-index:2;border-radius:0;overflow:hidden;touch-action:pan-y;background:transparent;}
 .scene-container canvas {display:block;outline:none;}
 .scene-webgl-fallback {height:100%;width:100%;background:radial-gradient(circle at center,#3984a158,transparent 55%);}
 .stage-card {position:absolute;z-index:4;display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid #7dc2e333;background:#0e1c30db;backdrop-filter:blur(15px);border-radius:10px;box-shadow:0 18px 38px #02051169;pointer-events:none;}
