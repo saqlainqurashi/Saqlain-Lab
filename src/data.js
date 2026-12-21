@@ -1,175 +1,55 @@
-// Portfolio content is separated from presentation so it is easy to update.
+// Portfolio content adapted from the Senior AI/ML Engineer resume (8 years).
 export const projects = [
   {
-    id: "01",
-    title: "Collect360",
-    type: "Enterprise / Banking",
-    group: "Enterprise AI",
-    status: "Enterprise project",
-    period: "2026",
-    headline: "Engineering a smarter collections ecosystem.",
-    description: "Collection management workflows for loan repayments, delinquency, follow-ups, Promise to Pay, hardship assessment and recovery escalation.",
-    contribution: "Designed and developed core workflows and microservices-oriented system architecture.",
-    stack: ["Python", "FastAPI", "Kafka", "PostgreSQL", "Memgraph", "AWS"],
-    url: "https://github.com/saqlainqurashi/CMS",
-    tone: "cyan",
-    symbol: "network",
-    notes: ["Customer and account collection journeys", "Event-driven recovery workflows and case handling", "API security and role-based access design"]
+    id: "01", title: "Enterprise RAG Platform", type: "Enterprise / Generative AI",
+    group: "GenAI & RAG", status: "Enterprise project", period: "2024",
+    headline: "Secure, source-grounded intelligence for enterprise documents.",
+    description: "An enterprise Retrieval-Augmented Generation platform designed to process large document collections and provide context-aware answers through LLMs.",
+    contribution: "Designed multi-tenant retrieval, hybrid search, source tracing and scalable FastAPI services.",
+    stack: ["Python", "LlamaIndex", "FAISS", "FastAPI", "PostgreSQL", "Pinecone", "AWS SageMaker"],
+    url: "", tone: "cyan", symbol: "brain",
+    notes: ["Isolated document namespaces and role-based access control", "Hybrid dense vector and BM25 retrieval with cross-encoder reranking", "Citation tracing for transparent, traceable answers"]
   },
   {
-    id: "02",
-    title: "GenInsuredAI",
-    type: "Enterprise / Insurtech",
-    group: "Enterprise AI",
-    status: "Enterprise project",
-    period: "2026",
-    headline: "Connecting the entire insurance lifecycle.",
-    description: "An AI-powered platform supporting lead acquisition, underwriting, policy issuance, management and customer servicing.",
-    contribution: "Contributed to intelligent workflows for underwriting, risk assessment and policy servicing.",
-    stack: ["Python", "FastAPI", "Kafka", "PostgreSQL", "AWS"],
-    url: "https://github.com/saqlainqurashi/getinsuredai",
-    tone: "violet",
-    symbol: "shield",
-    notes: ["End-to-end policy workflow design", "Intelligent risk assessment support", "Microservices and secure API integrations"]
+    id: "02", title: "LLM Fine-Tuning & Evaluation Pipeline", type: "LLM Engineering / MLOps",
+    group: "LLM Engineering", status: "Engineering project", period: "2024",
+    headline: "Configurable model adaptation, evaluation and experimentation.",
+    description: "An end-to-end pipeline for adapting open-source foundation models to domain-specific tasks through dataset preparation, LoRA/QLoRA training, evaluation and deployment.",
+    contribution: "Implemented YAML-driven training configuration, model fine-tuning workflows and experiment tracking.",
+    stack: ["Python", "Hugging Face", "LoRA", "QLoRA", "PEFT", "W&B", "AWS SageMaker"],
+    url: "", tone: "violet", symbol: "workflow",
+    notes: ["Configuration-driven model, dataset and hyperparameter selection", "Fine-tuning LLaMA 3 and Mistral 7B for classification, NER and domain QA", "Weights & Biases experiment tracking and reproducibility"]
   },
   {
-    id: "03",
-    title: "KnowledgeForge AI",
-    type: "Independent / GenAI",
-    group: "GenAI & RAG",
-    status: "Personal project",
-    period: "2026",
-    headline: "Turning documents into useful answers.",
-    description: "A retrieval-augmented knowledge platform that ingests documents, generates embeddings and answers grounded questions with source references.",
-    contribution: "Built the RAG pipeline, vector search, application interface and CI/CD workflow.",
-    stack: ["RAG", "FastAPI", "pgvector", "Gemini", "GitHub Actions", "AWS"],
-    url: "https://github.com/saqlainqurashi/KnowledgeForge-AI",
-    tone: "blue",
-    symbol: "brain",
-    notes: ["Document processing and semantic retrieval", "Vector embeddings with PostgreSQL / pgvector", "Automated tests and deployment workflow"]
-  },
-  {
-    id: "04",
-    title: "AI Voice Agent",
-    type: "Independent / Conversational AI",
-    group: "Automation",
-    status: "Personal project",
-    period: "2025",
-    headline: "A voice interface that can take action.",
-    description: "A real-estate voice agent for inbound and outbound calls, FAQs, calendar bookings and human-agent handoff.",
-    contribution: "Designed voice automation flows and service integrations.",
-    stack: ["Retell AI", "n8n", "LLMs", "Google Calendar", "Webhooks"],
-    url: "https://github.com/saqlainqurashi/n8n-AI-calling-agent",
-    tone: "peach",
-    symbol: "audio",
-    notes: ["Conversational call handling", "Appointment scheduling via calendar API", "Escalation and workflow automation"]
-  },
-  {
-    id: "05",
-    title: "SupportPilot AI",
-    type: "Independent / Full-stack",
-    group: "Automation",
-    status: "Personal project",
-    period: "2026",
-    headline: "Support operations, built as a system.",
-    description: "A multi-role support platform with ticket assignment, messaging, status tracking, priority management and secure authentication.",
-    contribution: "Built the FastAPI backend, React dashboards, RBAC and deployed application.",
-    stack: ["React", "FastAPI", "PostgreSQL", "JWT", "Vercel", "Render"],
-    url: "https://github.com/saqlainqurashi/SupportPilot-AI",
-    tone: "green",
-    symbol: "workflow",
-    notes: ["Admin, support-agent and customer flows", "Authentication and role-based access controls", "Ticket lifecycle and deployment"]
-  },
-  {
-    id: "06",
-    title: "Smart Parking",
-    type: "Independent / Computer Vision",
-    group: "Computer Vision",
-    status: "Personal project",
-    period: "2023",
-    headline: "Making physical spaces more intelligent.",
-    description: "Camera-based parking detection with live occupancy monitoring, reservation capabilities and administrative management.",
-    contribution: "Developed computer-vision functionality and supporting application flows.",
-    stack: ["YOLO", "OpenCV", "TensorFlow", "React", "FastAPI"],
-    url: "https://github.com/saqlainqurashi/AI-Powered-Smart-Parking-System",
-    tone: "yellow",
-    symbol: "scan",
-    notes: ["Real-time parking-space detection", "User availability and reservation interface", "Admin monitoring and management"]
-  },
-  {
-    id: "07",
-    title: "CloudDesk AI",
-    type: "Independent / Document AI",
-    group: "GenAI & RAG",
-    status: "Personal project",
-    period: "2026",
-    headline: "A cloud workspace for intelligent documents.",
-    description: "A document manager with secure cloud file storage and AI-powered text extraction and summarization.",
-    contribution: "Built file uploads, metadata storage, summarization and a full-stack interface.",
-    stack: ["React", "FastAPI", "PostgreSQL", "S3", "Gemini", "Docker"],
-    url: "https://github.com/saqlainqurashi/CloudDesk-AI",
-    tone: "rose",
-    symbol: "database",
-    notes: ["Private AWS S3 file storage", "Document content processing and AI summaries", "Docker-based local workflow"]
+    id: "03", title: "Model Monitoring & Automated Retraining", type: "Production ML / MLOps",
+    group: "MLOps", status: "Engineering project", period: "2024",
+    headline: "Keeping production models observable and resilient to drift.",
+    description: "A real-time monitoring service tracking model performance, prediction distributions, feature statistics and data drift, with automated alerting and retraining workflows.",
+    contribution: "Designed drift detection, event-driven monitoring and orchestrated retraining integrations.",
+    stack: ["Python", "FastAPI", "Apache Kafka", "PostgreSQL", "Grafana", "MLflow", "Airflow", "AWS"],
+    url: "", tone: "green", symbol: "database",
+    notes: ["Configurable drift thresholds against baseline distributions", "Kafka-based prediction logging and monitoring data pipelines", "Airflow-triggered retraining with Grafana dashboards and MLflow"]
   }
 ];
 
 export const experience = [
   {
-    role: "Senior AI/ML Engineer",
-    company: "Rizviz International",
-    period: "Sep 2026 — Present",
-    summary: "Engineering enterprise platforms including Collect360 and GenInsuredAI, with a focus on workflows, scalable services and AI-driven operations."
+    role: "Lead AI Engineer", company: "Cognizant", period: "Feb 2024 — Present",
+    summary: "Designing and deploying enterprise-grade LLM applications, document intelligence platforms and AI automation. Work spans RAG, LoRA/PEFT fine-tuning, LangGraph agents, FastAPI services, AWS deployment and MLOps monitoring."
   },
   {
-    role: "Lead AI & Automation Engineer",
-    company: "Systematic IT Solutions",
-    period: "Jun 2025 — Aug 2026",
-    summary: "Built intelligent chatbots, OpenAI integrations and n8n automation pipelines to simplify business processes."
+    role: "Senior AI/ML Engineer", company: "Rizviz International · Remote", period: "Apr 2011 — Jan 2024",
+    summary: "Developed predictive machine-learning models, enterprise RAG applications, AI agents and scalable backend APIs. Focus areas included model optimization, evaluation, AWS deployment and intelligent workflow automation."
   },
   {
-    role: "AI Developer & Instructor",
-    company: "Robotronics Pakistan",
-    period: "Feb 2024 — Mar 2025",
-    summary: "Developed machine-learning and computer-vision applications, while teaching applied AI concepts."
-  },
-  {
-    role: "AI/ML Engineer",
-    company: "Cognizant · Remote",
-    period: "Jul 2024 — Dec 2024",
-    summary: "Built AI-driven solutions across computer vision, sentiment analysis and recommendation systems."
-  },
-  {
-    role: "AI/ML Engineer",
-    company: "Inxol Technologies",
-    period: "Dec 2022 — Dec 2023",
-    summary: "Researched, trained and implemented machine-learning models for practical use cases."
+    role: "Machine Learning Engineer", company: "Arbisoft · Lahore, Pakistan", period: "Mar 2018 — Jan 2021",
+    summary: "Built predictive models and AI-powered solutions, developed data processing pipelines with Python, Pandas, NumPy and SQL, optimized model performance and integrated models into production APIs."
   }
 ];
 
 export const skillGroups = [
-  {
-    number: "01",
-    title: "Intelligence",
-    subtitle: "Models & reasoning",
-    skills: ["Generative AI", "LLMs", "RAG", "Transformers", "PyTorch", "TensorFlow", "Computer Vision"]
-  },
-  {
-    number: "02",
-    title: "Orchestration",
-    subtitle: "Agents & automation",
-    skills: ["LangChain", "LangGraph", "MCP", "n8n", "Prompt Engineering", "REST APIs"]
-  },
-  {
-    number: "03",
-    title: "Engineering",
-    subtitle: "Applications & systems",
-    skills: ["Python", "FastAPI", "React", "PostgreSQL", "Kafka", "Microservices", "System Design"]
-  },
-  {
-    number: "04",
-    title: "Infrastructure",
-    subtitle: "Cloud & delivery",
-    skills: ["AWS", "Docker", "CI/CD", "GitHub Actions", "Kubernetes", "MLOps", "JWT / RBAC"]
-  }
+  { number: "01", title: "LLM & Generative AI", subtitle: "Retrieval, agents & fine-tuning", skills: ["RAG", "LLM Fine-Tuning", "LoRA / QLoRA", "PEFT", "LangChain", "LangGraph", "LlamaIndex", "AI Agents", "Embeddings", "Reranking"] },
+  { number: "02", title: "Machine Learning", subtitle: "Models & intelligence", skills: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "LightGBM", "Neural Networks", "Classification", "Regression", "Anomaly Detection", "SHAP"] },
+  { number: "03", title: "Backend & Data", subtitle: "Applications & pipelines", skills: ["Python", "FastAPI", "Flask", "Django", "REST APIs", "Pandas", "NumPy", "SQL", "PySpark", "Kafka"] },
+  { number: "04", title: "MLOps & Cloud", subtitle: "Production & delivery", skills: ["AWS", "Docker", "Kubernetes", "MLflow", "CI/CD", "Airflow", "Weights & Biases", "Model Monitoring", "SageMaker", "Scalable Serving"] }
 ];
