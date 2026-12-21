@@ -1,15 +1,15 @@
 import { Download, Mail, Phone, ArrowUpRight, FileText } from "lucide-react";
 
-export const RESUME_PATH = "/Muhammad-Saqlain-Arshad-Resume.pdf";
-export const CONTACT_EMAIL = "muhammadsaqlainarshad@gmail.com";
+export const RESUME_PATH = "mailto:working.saqlain.arshad@gmail.com?subject=Resume%20Request";
+export const CONTACT_EMAIL = "working.saqlain.arshad@gmail.com";
 export const CONTACT_PHONE = "+92 313 497 5658";
 export const PHONE_HREF = "tel:+923134975658";
 
 export function ResumeLink({className = "", children, icon = true}) {
-  return <a href={RESUME_PATH} download="Muhammad-Saqlain-Arshad-Resume.pdf"
-    type="application/pdf" className={className} aria-label="Download Muhammad Saqlain Arshad resume PDF">
+  return <a href={RESUME_PATH} 
+    type="application/pdf" className={className} aria-label="Request Muhammad Saqlain resume by email">
     {icon && <Download size={17}/>}
-    {children || "Download resume"}
+    {children || "Request resume"}
   </a>;
 }
 
@@ -43,7 +43,7 @@ export function MobileQuickDock() {
 export function ResumeHighlight() {
   return <div className="resume-highlight">
     <div className="resume-highlight-icon"><FileText size={22}/></div>
-    <div><strong>Prefer the full story?</strong><p>Explore my experience, projects, skills and certifications in my 3-page PDF resume.</p></div>
+    <div><strong>Prefer the full story?</strong><p>Request a copy of my detailed resume by email.</p></div>
     <ResumeLink className="resume-highlight-button">Get my resume <ArrowUpRight size={15}/></ResumeLink>
   </div>;
 }
