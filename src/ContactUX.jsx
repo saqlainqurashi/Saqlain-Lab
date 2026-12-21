@@ -7,7 +7,7 @@ export const PHONE_HREF = "tel:+923134975658";
 
 export function ResumeLink({className = "", children, icon = true}) {
   return <a href={RESUME_PATH} 
-    type="application/pdf" className={className} aria-label="Request Muhammad Saqlain resume by email">
+    className={className} aria-label="Request Muhammad Saqlain resume by email">
     {icon && <Download size={17}/>}
     {children || "Request resume"}
   </a>;
