@@ -12,9 +12,9 @@ import HeroExperience from "./HeroExperience";
 import SignalLab from "./SignalLab";
 import { ResumeLink, ContactCards, MobileQuickDock, ResumeHighlight, CONTACT_EMAIL, CONTACT_PHONE, PHONE_HREF } from "./ContactUX";
 
-const email = "muhammadsaqlainarshad@gmail.com";
+const email = "working.saqlain.arshad@gmail.com";
 const github = "https://github.com/saqlainqurashi";
-const linkedin = "https://www.linkedin.com/in/muhammad-saqlain-arshad/";
+const linkedin = "https://www.linkedin.com/in/muhammad-saqlain-arshad";
 
 const filters = ["All", "Enterprise AI", "GenAI & RAG", "Automation", "Computer Vision"];
 
@@ -120,7 +120,7 @@ function App() {
           <div className="hero-copy">
             <div className="eyebrow"><span className="pulse-dot"/> SENIOR AI / ML ENGINEER <span className="eyebrow-line"/></div>
             <h1 id="hero-title">Beyond<br/><em>the prompt.</em><br/>Into <span className="hero-outline">production.</span></h1>
-            <p className="hero-description">I'm <strong>Muhammad Saqlain Arshad</strong> (Saqlain Arshad), a Senior AI/ML Engineer building intelligent software that goes beyond demos — from RAG and AI automation to enterprise platforms that solve real problems.</p>
+            <p className="hero-description">I'm <strong>Muhammad Saqlain</strong>, a Senior AI/ML Engineer with 8 years of experience designing, developing and deploying intelligent solutions across machine learning, Generative AI and automation.</p>
             <div className="hero-buttons">
               <a href="#work" className="button button-primary">Explore my work <ArrowUpRight size={18}/></a>
               <ResumeLink className="button button-outline hero-cta-resume">Download CV <ArrowUpRight size={17}/></ResumeLink>
@@ -143,15 +143,15 @@ function App() {
           <div className="about-layout">
             <div><h2 className="statement">I don't just build models.<br/><span>I build what comes next.</span></h2></div>
             <div className="about-copy">
-              <p>My work sits at the intersection of <strong>AI research, product engineering, and real-world delivery</strong>. I design intelligent workflows, build reliable APIs, and connect emerging AI capabilities with systems that people actually use.</p>
-              <p>From banking and insurance platforms to retrieval-augmented assistants and automation agents, I enjoy the full journey from system design to deployment.</p>
+              <p>With 8 years of experience, my work spans <strong>machine learning, Generative AI, enterprise document intelligence and production engineering</strong>. I build reliable AI applications, scalable APIs and intelligent workflows.</p>
+              <p>From enterprise RAG and LLM fine-tuning to model monitoring and automated retraining, I focus on taking AI systems from development into dependable production environments.</p>
               <a className="inline-link" href="#experience">More about my journey <ArrowUpRight size={16}/></a>
             </div>
           </div>
           <ResumeHighlight/>
           <div className="info-strip">
-            <div><span className="info-icon"><Code2 size={20}/></span><span><strong>Since 2022</strong><small>Building AI solutions</small></span></div>
-            <div><span className="info-icon"><Network size={20}/></span><span><strong>Enterprise + independent</strong><small>Real-world engineering</small></span></div>
+            <div><span className="info-icon"><Code2 size={20}/></span><span><strong>8 Years</strong><small>AI/ML engineering experience</small></span></div>
+            <div><span className="info-icon"><Network size={20}/></span><span><strong>LLMs + ML Systems</strong><small>From models to production</small></span></div>
             <div><span className="info-icon"><Globe2 size={20}/></span><span><strong>Remote & collaborative</strong><small>Open to global opportunities</small></span></div>
           </div>
         </section>
@@ -172,7 +172,7 @@ function App() {
             <div className="arch-feature-copy">
               <span>DEEP DIVE / FEATURED ARCHITECTURE</span>
               <h3>Inside the RAG pipeline.</h3>
-              <p>See how KnowledgeForge AI moves from uploaded documents to grounded answers. Explore every stage of the system.</p>
+              <p>Explore how enterprise documents move through ingestion, hybrid retrieval, reranking and source-grounded LLM responses.</p>
               <button type="button" onClick={() => openProject(projects[2])}>Explore the architecture <ArrowUpRight size={16}/></button>
             </div>
             <div className="arch-feature-flow" aria-hidden="true"><span>INGEST</span><ArrowRight size={16}/><span>EMBED</span><ArrowRight size={16}/><span>RETRIEVE</span><ArrowRight size={16}/><span>ANSWER</span></div>
@@ -193,7 +193,7 @@ function App() {
                 <div className="timeline-marker">{i === 0 ? <span className="current-dot"/> : <span/>}</div>
                 <div className="timeline-content"><div className="timeline-date">{item.period}</div><h3>{item.role}</h3><div className="timeline-company">{item.company}</div><p>{item.summary}</p></div>
               </article>)}
-              <div className="education-note"><BookOpen size={18}/><span><strong>Foundation</strong> — BSc Electrical Engineering, Punjab University (2019–2023)</span></div>
+              <div className="education-note"><BookOpen size={18}/><span><strong>Foundation</strong> — BSc Electrical & Computer Science, University of the Punjab</span></div>
             </div>
           </div>
         </section>
@@ -209,7 +209,7 @@ function App() {
               <div className="skill-tags">{group.skills.map(skill => <span key={skill}>{skill}</span>)}</div>
             </div>)}
           </div>
-          <div className="credential-note"><Check size={17}/> Certifications across Microsoft Azure AI, Huawei HCIA, and transformer models.</div>
+          <div className="credential-note"><Check size={17}/> Focus areas: LLM systems, model fine-tuning, evaluation, MLOps and scalable AI deployment.</div>
         </section>
 
         <section className="contact-section section" id="contact">
@@ -225,7 +225,7 @@ function App() {
         </section>
       </main>
 
-      <footer className="site-footer"><div className="container footer-inner"><Mark/><span>© {new Date().getFullYear()} Muhammad Saqlain Arshad</span><a className="phone-link-footer" href={PHONE_HREF}><Phone size={14}/>{CONTACT_PHONE}</a><a href="#top">BACK TO TOP ↑</a></div></footer>
+      <footer className="site-footer"><div className="container footer-inner"><Mark/><span>© {new Date().getFullYear()} Muhammad Saqlain</span><a className="phone-link-footer" href={PHONE_HREF}><Phone size={14}/>{CONTACT_PHONE}</a><a href="#top">BACK TO TOP ↑</a></div></footer>
       <MobileQuickDock/>
       <CaseStudyDialog project={selectedProject} onClose={closeProject}/>
     </div>
