@@ -103,7 +103,7 @@ function App() {
               <a key={label} href={"#" + label.toLowerCase()} onClick={() => setMenuOpen(false)}>{label}</a>
             )}
             <a className="nav-mobile-contact" href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
-            <ResumeLink className="resume-nav-link">Download CV</ResumeLink>
+            <ResumeLink className="resume-nav-link">Request CV</ResumeLink>
           </nav>
           <ResumeLink className="nav-desktop-resume"><span>RESUME</span></ResumeLink>
           <a className="nav-contact" href="#contact">LET'S TALK <ArrowUpRight size={15}/></a>
@@ -123,7 +123,7 @@ function App() {
             <p className="hero-description">I'm <strong>Muhammad Saqlain</strong>, a Senior AI/ML Engineer with 8 years of experience designing, developing and deploying intelligent solutions across machine learning, Generative AI and automation.</p>
             <div className="hero-buttons">
               <a href="#work" className="button button-primary">Explore my work <ArrowUpRight size={18}/></a>
-              <ResumeLink className="button button-outline hero-cta-resume">Download CV <ArrowUpRight size={17}/></ResumeLink>
+              <ResumeLink className="button button-outline hero-cta-resume">Request CV <ArrowUpRight size={17}/></ResumeLink>
             </div>
             <div className="hero-direct-contact"><a href={"mailto:" + CONTACT_EMAIL} aria-label={"Email " + CONTACT_EMAIL}><Mail size={15}/>{CONTACT_EMAIL}</a><a href={PHONE_HREF} aria-label={"Call " + CONTACT_PHONE}><Phone size={15}/>{CONTACT_PHONE}</a></div>
             <div className="hero-footnote"><span className="footnote-line"/><span>BASED IN LAHORE, PAKISTAN <b>·</b> WORKING ACROSS BORDERS</span></div>
